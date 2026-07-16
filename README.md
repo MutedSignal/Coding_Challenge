@@ -12,8 +12,14 @@ python -m venv myvenv
 py -3.x -m venv myvenv
 ```
 2. Activate the virtual environment
-```myvenv\Scripts\activate```
-3. Install everything in requirements.txt
-```pip install -r requirements.txt```
-4. Run the program
-```python .\Lonely_Words_Code.py```
+```
+myvenv\Scripts\activate
+```
+4. Install everything in requirements.txt
+```
+pip install -r requirements.txt
+```
+6. Run the program
+```
+python .\{file_name}.py
+```
